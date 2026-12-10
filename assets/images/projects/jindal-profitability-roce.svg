@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="chart2-title chart2-desc">
+  <title id="chart2-title">Jindal Stainless Ltd — Profitability Margins and ROCE (FY2015–FY2024)</title>
+  <desc id="chart2-desc">Ten-year trajectory of Gross Margin, EBITDA Margin, and Return on Capital Employed showing ROCE expanding from -0.38% in FY2015 to a 31.32% peak in FY2022 and 18.74% in FY2024.</desc>
+  <rect width="960" height="560" fill="#0A0F1E"/>
+  <rect x="20" y="20" width="920" height="520" fill="none" stroke="#8FA3C7" stroke-opacity="0.25" stroke-width="1"/>
+
+  <text x="48" y="60" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2">EXHIBIT 02 · PROFITABILITY &amp; CAPITAL EFFICIENCY (FY2015–FY2024)</text>
+  <text x="48" y="92" fill="#FFFFFF" font-family="Georgia, serif" font-size="24">Operating Margins &amp; Return on Capital Employed (%)</text>
+
+  <!-- Legend -->
+  <line x1="50" y1="122" x2="72" y2="122" stroke="#E8743B" stroke-width="2.5"/>
+  <text x="80" y="126" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11">ROCE (%) — Mean 13.26%</text>
+  <line x1="255" y1="122" x2="277" y2="122" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="285" y="126" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11">Gross Margin (%) — Mean 13.69%</text>
+  <line x1="500" y1="122" x2="522" y2="122" stroke="#8FA3C7" stroke-width="2.5"/>
+  <text x="530" y="126" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">EBITDA Margin (%) — Mean 10.43%</text>
+
+  <!-- Plot Area: x=90..900 (w=810, step=90), y=160..465 (h=305), Range -5% to 35% (span=40%, 7.625px per 1%) -->
+  <!-- y(pct) = 465 - (pct + 5) * 7.625 -->
+  <!-- -5%: 465 | 0%: 426.9 | 10%: 350.6 | 20%: 274.4 | 30%: 198.1 | 35%: 160 -->
+  <line x1="90" y1="426.9" x2="900" y2="426.9" stroke="#8FA3C7" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="76" y="430.9" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">0%</text>
+
+  <line x1="90" y1="350.6" x2="900" y2="350.6" stroke="#8FA3C7" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="76" y="354.6" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">10%</text>
+
+  <line x1="90" y1="274.4" x2="900" y2="274.4" stroke="#8FA3C7" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="76" y="278.4" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">20%</text>
+
+  <line x1="90" y1="198.1" x2="900" y2="198.1" stroke="#8FA3C7" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="76" y="202.1" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">30%</text>
+
+  <!-- Gross Margin: 9.68, 12.40, 16.30, 15.21, 11.15, 11.62, 14.89, 18.09, 13.09, 14.51 -->
+  <polyline
+    points="90,353.1 180,332.3 270,302.6 360,310.9 450,341.9 540,338.3 630,313.4 720,289.0 810,327.1 900,316.2"
+    fill="none" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- EBITDA Margin: 5.31, 8.02, 12.56, 11.54, 8.59, 8.74, 11.69, 15.55, 10.05, 12.20 -->
+  <polyline
+    points="90,386.4 180,365.7 270,331.1 360,338.9 450,361.4 540,360.2 630,337.8 720,308.3 810,350.2 900,333.9"
+    fill="none" stroke="#8FA3C7" stroke-width="2" stroke-dasharray="5 3"/>
+
+  <!-- ROCE: -0.38, 2.13, 10.91, 13.68, 11.66, 10.67, 15.87, 31.32, 18.01, 18.74 -->
+  <polyline
+    points="90,429.8 180,410.6 270,343.7 360,322.6 450,338.0 540,345.5 630,305.9 720,188.1 810,289.5 900,284.0"
+    fill="none" stroke="#E8743B" stroke-width="2.75"/>
+
+  <!-- Highlight Markers -->
+  <circle cx="90" cy="429.8" r="4" fill="#E8743B"/>
+  <circle cx="720" cy="188.1" r="5" fill="#E8743B"/>
+  <circle cx="900" cy="284.0" r="4.5" fill="#E8743B"/>
+  <circle cx="900" cy="316.2" r="3.5" fill="#FFFFFF"/>
+  <circle cx="900" cy="333.9" r="3.5" fill="#8FA3C7"/>
+
+  <text x="94" y="446" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="10">-0.38%</text>
+  <text x="720" y="176" text-anchor="middle" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">Peak ROCE: 31.32%</text>
+  <text x="894" y="274" text-anchor="end" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">18.74%</text>
+  <text x="894" y="309" text-anchor="end" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="10">14.51%</text>
+  <text x="894" y="348" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="10">12.20%</text>
+
+  <!-- X Labels -->
+  <text x="90" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY15</text>
+  <text x="180" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY16</text>
+  <text x="270" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY17</text>
+  <text x="360" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY18</text>
+  <text x="450" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY19</text>
+  <text x="540" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY20</text>
+  <text x="630" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY21</text>
+  <text x="720" y="492" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11">FY22</text>
+  <text x="810" y="492" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY23</text>
+  <text x="900" y="492" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">FY24</text>
+
+  <text x="48" y="526" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="10">Source: Jindal Stainless Ltd Ratio Analysis Sheet · Interest coverage rose from -0.05x (FY15) to 6.90x (FY24).</text>
+</svg>

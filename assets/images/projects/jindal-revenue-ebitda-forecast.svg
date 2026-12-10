@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="chart1-title chart1-desc">
+  <title id="chart1-title">Jindal Stainless Ltd — Sales Historical and Forecast Trajectory (FY2015–FY2033)</title>
+  <desc id="chart1-desc">Historical sales from INR 6,932.9 Cr in FY2015 to INR 38,562.5 Cr in FY2024, linear trend projection through FY2029 (INR 52,778.0 Cr), and confidence interval forecast through FY2033 (INR 67,435.1 Cr).</desc>
+  <rect width="960" height="560" fill="#0A0F1E"/>
+  <rect x="20" y="20" width="920" height="520" fill="none" stroke="#8FA3C7" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="48" y="60" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2">EXHIBIT 01 · REVENUE &amp; FORECAST TRAJECTORY (INR CRORES)</text>
+  <text x="48" y="92" fill="#FFFFFF" font-family="Georgia, serif" font-size="24">Jindal Stainless Ltd — Historical Sales &amp; 2033 Forecast</text>
+
+  <!-- Legend -->
+  <circle cx="56" cy="122" r="4" fill="#FFFFFF"/>
+  <text x="68" y="126" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11">Historical (FY15–FY24)</text>
+  <circle cx="226" cy="122" r="4" fill="#E8743B"/>
+  <text x="238" y="126" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11">Trend &amp; Forecast (FY25E–FY33E)</text>
+  <rect x="448" y="116" width="14" height="10" fill="#8FA3C7" fill-opacity="0.2" stroke="#8FA3C7" stroke-width="1"/>
+  <text x="470" y="126" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">Confidence Band (FY30E–FY33E)</text>
+
+  <!-- Plot Area: x=84..904 (w=820), y=155..475 (h=320), Y max = 85000 -->
+  <!-- Y Gridlines (0, 20000, 40000, 60000, 80000) -->
+  <line x1="84" y1="475" x2="904" y2="475" stroke="#8FA3C7" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="72" y="479" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">0</text>
+
+  <line x1="84" y1="399.7" x2="904" y2="399.7" stroke="#8FA3C7" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="72" y="403.7" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">20k</text>
+
+  <line x1="84" y1="324.4" x2="904" y2="324.4" stroke="#8FA3C7" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="72" y="328.4" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">40k</text>
+
+  <line x1="84" y1="249.1" x2="904" y2="249.1" stroke="#8FA3C7" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="72" y="253.1" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">60k</text>
+
+  <line x1="84" y1="173.8" x2="904" y2="173.8" stroke="#8FA3C7" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="72" y="177.8" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">80k</text>
+
+  <!-- Forecast Divider at FY24 (index 9: x = 84 + 9*(820/18) = 494) -->
+  <line x1="494" y1="155" x2="494" y2="475" stroke="#E8743B" stroke-opacity="0.45" stroke-dasharray="4 4" stroke-width="1"/>
+  <text x="502" y="170" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="10" letter-spacing="1">FORECAST HORIZON</text>
+
+  <!-- Confidence Band Polygon (FY29=722, FY30=767.5, FY31=813, FY32=858.5, FY33=904) -->
+  <!-- y = 475 - (val/85000)*320 -->
+  <!-- FY29: 52778 -> 276.3 -->
+  <!-- FY30 Upper: 66053 -> 226.3 | Lower: 46956 -> 298.2 -->
+  <!-- FY31 Upper: 70828 -> 208.4 | Lower: 49468 -> 288.8 -->
+  <!-- FY32 Upper: 75498 -> 190.8 | Lower: 52085 -> 278.9 -->
+  <!-- FY33 Upper: 80089 -> 173.5 | Lower: 54782 -> 268.8 -->
+  <polygon
+    points="722,276.3 767.5,226.3 813,208.4 858.5,190.8 904,173.5 904,268.8 858.5,278.9 813,288.8 767.5,298.2 722,276.3"
+    fill="#8FA3C7" fill-opacity="0.16"/>
+  <polyline points="722,276.3 767.5,226.3 813,208.4 858.5,190.8 904,173.5" fill="none" stroke="#8FA3C7" stroke-opacity="0.65" stroke-dasharray="3 3" stroke-width="1.25"/>
+  <polyline points="722,276.3 767.5,298.2 813,288.8 858.5,278.9 904,268.8" fill="none" stroke="#8FA3C7" stroke-opacity="0.65" stroke-dasharray="3 3" stroke-width="1.25"/>
+
+  <!-- Historical Polyline (FY15..FY24, step=45.556) -->
+  <!-- FY15(84):6933->448.9 | FY16(129.6):7144->448.1 | FY17(175.1):9279->440.1 | FY18(220.7):11638->431.2 | FY19(266.2):13557->424.0 | FY20(311.8):12951->426.2 | FY21(357.3):12188->429.1 | FY22(402.9):32733->351.8 | FY23(448.4):35697->340.6 | FY24(494):38562->329.8 -->
+  <polyline
+    points="84,448.9 129.6,448.1 175.1,440.1 220.7,431.2 266.2,424.0 311.8,426.2 357.3,429.1 402.9,351.8 448.4,340.6 494,329.8"
+    fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+
+  <!-- Forecast Polyline (FY24..FY33) -->
+  <!-- FY25(539.6):38163->331.3 | FY26(585.1):41817->317.6 | FY27(630.7):45471->303.8 | FY28(676.2):49124->290.1 | FY29(721.8):52778->276.3 | FY30(767.3):56505->262.3 | FY31(812.9):60148->248.6 | FY32(858.4):63792->234.8 | FY33(904):67435->221.1 -->
+  <polyline
+    points="494,329.8 539.6,331.3 585.1,317.6 630.7,303.8 676.2,290.1 722,276.3 767.5,262.3 813,248.6 858.5,234.8 904,221.1"
+    fill="none" stroke="#E8743B" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- Data Points -->
+  <circle cx="84" cy="448.9" r="3.5" fill="#FFFFFF"/>
+  <circle cx="266.2" cy="424.0" r="3.5" fill="#FFFFFF"/>
+  <circle cx="357.3" cy="429.1" r="3.5" fill="#FFFFFF"/>
+  <circle cx="402.9" cy="351.8" r="4" fill="#FFFFFF"/>
+  <circle cx="494" cy="329.8" r="4.5" fill="#FFFFFF" stroke="#E8743B" stroke-width="2"/>
+  <circle cx="722" cy="276.3" r="4" fill="#E8743B"/>
+  <circle cx="904" cy="221.1" r="4.5" fill="#E8743B"/>
+
+  <!-- Value Callouts -->
+  <text x="84" y="438" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="10">₹6,933 Cr</text>
+  <text x="380" y="340" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="10">₹32,733 Cr</text>
+  <text x="494" y="315" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">₹38,562 Cr</text>
+  <text x="722" y="262" text-anchor="middle" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11">₹52,778 Cr</text>
+  <text x="904" y="206" text-anchor="end" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">₹67,435 Cr</text>
+  <text x="904" y="164" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="10">Upper: ₹80,089 Cr</text>
+  <text x="904" y="284" text-anchor="end" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="10">Lower: ₹54,782 Cr</text>
+
+  <!-- X Axis Labels -->
+  <text x="84" y="498" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY15</text>
+  <text x="220.7" y="498" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY18</text>
+  <text x="357.3" y="498" text-anchor="middle" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="11">FY21</text>
+  <text x="494" y="498" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">FY24</text>
+  <text x="722" y="498" text-anchor="middle" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11">FY29E</text>
+  <text x="904" y="498" text-anchor="end" fill="#E8743B" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">FY33E</text>
+
+  <text x="48" y="526" fill="#8FA3C7" font-family="Inter, Arial, sans-serif" font-size="10">Source: Jindal Stainless Ltd Financial Model v2.1 · Linear regression (FY25–FY29) &amp; confidence bounds (FY30–FY33).</text>
+</svg>

@@ -447,6 +447,289 @@
   color: var(--color-silver-blue);
 }
 
+/* Jindal Stainless Flagship Case Study */
+.case-study-shell {
+  margin-top: 2.5rem;
+  border: 1px solid var(--border-silver-subtle);
+  background-color: var(--surface-navy-tint);
+  padding: clamp(1.75rem, 4vw, 3rem);
+}
+
+.case-study-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 2.5rem;
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid var(--border-silver-subtle);
+  align-items: start;
+}
+
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding-block: 2rem;
+  border-bottom: 1px solid var(--border-silver-subtle);
+}
+
+.kpi-box {
+  padding: 1.25rem;
+  border: 1px solid var(--border-silver-subtle);
+  background-color: var(--color-navy);
+}
+
+.kpi-box__label {
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-silver-blue);
+}
+
+.kpi-box__value {
+  margin-top: 0.45rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+.kpi-box__sub {
+  margin-top: 0.35rem;
+  font-size: var(--text-xs);
+  color: var(--color-copper);
+}
+
+.assumptions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding-block: 2.25rem;
+  border-bottom: 1px solid var(--border-silver-subtle);
+}
+
+.assumption-panel {
+  padding: 1.75rem;
+  border: 1px solid var(--border-silver-subtle);
+  background-color: var(--color-navy);
+}
+
+.assumption-panel__title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--color-white);
+  margin-bottom: 1rem;
+}
+
+.assumption-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.assumption-list li {
+  position: relative;
+  padding-left: 1.15rem;
+  font-size: var(--text-sm);
+  color: var(--color-silver-blue);
+}
+
+.assumption-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 1px;
+  background-color: var(--color-copper);
+}
+
+.assumption-list strong {
+  color: var(--color-white);
+  font-weight: 500;
+}
+
+/* Interactive Chart Workbench */
+.chart-workbench {
+  padding-block: 2.25rem;
+  border-bottom: 1px solid var(--border-silver-subtle);
+}
+
+.chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.chart-stage-wrap {
+  padding: 1.25rem;
+  border: 1px solid var(--border-silver-subtle);
+  background-color: var(--color-navy);
+}
+
+.interactive-chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.chart-node {
+  cursor: pointer;
+  transition: r 150ms ease;
+}
+
+.chart-node:hover,
+.chart-node:focus {
+  r: 7;
+  outline: none;
+}
+
+.chart-readout {
+  margin-top: 0.9rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border-silver-subtle);
+  background-color: var(--surface-navy-tint);
+  font-size: var(--text-sm);
+  color: var(--color-white);
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-summary {
+  margin-top: 0.85rem;
+  font-size: var(--text-sm);
+  color: var(--color-silver-blue);
+}
+
+/* Data Tables */
+.data-tables-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding-block: 2.25rem;
+  border-bottom: 1px solid var(--border-silver-subtle);
+}
+
+.table-card {
+  border: 1px solid var(--border-silver-subtle);
+  background-color: var(--color-navy);
+  padding: 1.5rem;
+  overflow-x: auto;
+}
+
+.table-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--color-white);
+  margin-bottom: 1rem;
+}
+
+.finance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.finance-table th,
+.finance-table td {
+  padding: 0.65rem 0.6rem;
+  text-align: right;
+  border-bottom: 1px solid var(--border-silver-subtle);
+  white-space: nowrap;
+}
+
+.finance-table th:first-child,
+.finance-table td:first-child {
+  text-align: left;
+  color: var(--color-white);
+  font-weight: 500;
+}
+
+.finance-table th {
+  color: var(--color-silver-blue);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom-color: var(--border-silver-medium);
+}
+
+.finance-table td {
+  color: var(--color-silver-blue);
+}
+
+.finance-table tr.is-highlight td {
+  color: var(--color-copper);
+  font-weight: 600;
+}
+
+/* Visual Exhibit Image Cards */
+.exhibits-section {
+  padding-top: 2.25rem;
+}
+
+.exhibits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.exhibit-card {
+  border: 1px solid var(--border-silver-subtle);
+  background-color: var(--color-navy);
+  display: flex;
+  flex-direction: column;
+}
+
+.exhibit-card__img-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-silver-subtle);
+  cursor: zoom-in;
+}
+
+.exhibit-card__img-btn img {
+  width: 100%;
+  aspect-ratio: 12 / 7;
+  object-fit: contain;
+  background-color: var(--color-navy);
+  transition: transform var(--duration-base) var(--ease-editorial);
+}
+
+.exhibit-card__img-btn:hover img {
+  transform: scale(1.02);
+}
+
+.exhibit-card__body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.exhibit-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+.exhibit-card__caption {
+  font-size: var(--text-xs);
+  color: var(--color-silver-blue);
+}
+
+.exhibit-card__footer {
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
 /* Lightbox Viewer (Ready for Verified Screenshots) */
 .lightbox-backdrop {
   position: fixed;
