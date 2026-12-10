@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Gummadavelly Amar Shanmukh</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="site-header" class="site-header is-scrolled">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-mark" aria-label="Gummadavelly Amar Shanmukh — Home">
+        <span>Amar Shanmukh</span><span class="brand-mark__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="about.html" class="site-nav__link">About</a></li>
+          <li><a href="services.html" class="site-nav__link">Services</a></li>
+          <li><a href="projects.html" class="site-nav__link">Projects</a></li>
+          <li><a href="experience.html" class="site-nav__link">Experience</a></li>
+          <li><a href="contact.html" class="site-nav__link">Contact</a></li>
+        </ul>
+
+        <div class="site-nav__actions">
+          <a href="contact.html" class="btn btn--primary btn--sm">Contact Me</a>
+          <button
+            id="nav-toggle"
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu">
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-menu__list">
+        <li><a href="index.html" class="mobile-menu__link">Home</a></li>
+        <li><a href="about.html" class="mobile-menu__link">About</a></li>
+        <li><a href="services.html" class="mobile-menu__link">Services</a></li>
+        <li><a href="projects.html" class="mobile-menu__link">Projects</a></li>
+        <li><a href="experience.html" class="mobile-menu__link">Experience</a></li>
+        <li><a href="contact.html" class="mobile-menu__link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__meta">
+      <span>Hyderabad, Telangana, India</span>
+      <a href="mailto:amarshanmukh@gmail.com">amarshanmukh@gmail.com</a>
+    </div>
+  </div>
+
+  <main class="not-found-section">
+    <div class="container">
+      <p class="eyebrow">404 Error</p>
+      <p class="not-found__code tabular-nums" style="margin-top: 1rem;">404</p>
+      <h1 class="section-heading" style="margin-top: 1rem;">
+        This page could not be <em>found.</em>
+      </h1>
+      <p style="margin-top: 1rem; max-width: 48ch; color: var(--color-silver-blue);">
+        The link you followed may be outdated or mistyped. Return to the portfolio homepage or
+        explore another section below.
+      </p>
+      <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem;">
+        <a href="index.html" class="btn btn--primary">Return Home</a>
+        <a href="contact.html" class="btn btn--secondary">Contact Me</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
