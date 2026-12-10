@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gummadavelly Amar Shanmukh — Finance, Analytics &amp; Strategic Thinking</title>
+  <meta name="description" content="Professional portfolio of Gummadavelly Amar Shanmukh — B.Com (Honors) graduate in Hyderabad focused on Financial Analysis, Business Analytics, Business Intelligence, and Excel Solutions.">
+  <meta property="og:title" content="Gummadavelly Amar Shanmukh — Turning Data Into Decisions">
+  <meta property="og:description" content="Finance. Analytics. Strategic Thinking. Portfolio of Gummadavelly Amar Shanmukh, Hyderabad, India.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Google Fonts: Strictly 2 Families (Cormorant Garamond + Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Synchronous Intro Eligibility Check (Skipped on repeat session visits or reduced-motion) -->
+  <script>
+    (function () {
+      try {
+        var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var seen = sessionStorage.getItem('amar_intro_seen') === '1';
+        if (!reduced && !seen) {
+          document.documentElement.classList.add('intro-active');
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Cinematic Session-Once Opening Sequence -->
+  <div id="intro-curtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-stage">
+      <p class="intro-stage__name">Gummadavelly Amar Shanmukh</p>
+      <p class="intro-stage__role">Finance &middot; Analytics &middot; Strategic Thinking</p>
+      <div class="intro-stage__frame">
+        <div class="intro-stage__photo-wrap">
+          <img
+            src="assets/images/amar-portrait.jpg"
+            alt="Portrait of Gummadavelly Amar Shanmukh"
+            class="intro-stage__photo"
+            width="400"
+            height="500">
+        </div>
+      </div>
+    </div>
+    <button id="intro-skip" class="intro-skip" type="button">Skip Intro</button>
+  </div>
+
+  <!-- Minimalist Sticky Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-mark" aria-label="Gummadavelly Amar Shanmukh — Home">
+        <span>Amar Shanmukh</span><span class="brand-mark__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link is-active" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="site-nav__link">About</a></li>
+          <li><a href="services.html" class="site-nav__link">Services</a></li>
+          <li><a href="projects.html" class="site-nav__link">Projects</a></li>
+          <li><a href="experience.html" class="site-nav__link">Experience</a></li>
+          <li><a href="contact.html" class="site-nav__link">Contact</a></li>
+        </ul>
+
+        <div class="site-nav__actions">
+          <a href="contact.html" class="btn btn--primary btn--sm">Contact Me</a>
+          <button
+            id="nav-toggle"
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu">
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-menu__list">
+        <li><a href="index.html" class="mobile-menu__link is-active" aria-current="page">Home</a></li>
+        <li><a href="about.html" class="mobile-menu__link">About</a></li>
+        <li><a href="services.html" class="mobile-menu__link">Services</a></li>
+        <li><a href="projects.html" class="mobile-menu__link">Projects</a></li>
+        <li><a href="experience.html" class="mobile-menu__link">Experience</a></li>
+        <li><a href="contact.html" class="mobile-menu__link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__meta">
+      <span>Hyderabad, Telangana, India</span>
+      <a href="mailto:amarshanmukh@gmail.com">amarshanmukh@gmail.com</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. CINEMATIC HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="container">
+        <div class="hero__meta-bar">
+          <span>Hyderabad, Telangana, India</span>
+          <span>Finance &middot; Business Analytics &middot; Consulting</span>
+        </div>
+
+        <div class="hero__grid">
+          <div>
+            <p class="eyebrow">Gummadavelly Amar Shanmukh</p>
+            <h1 id="hero-headline" class="hero__title">
+              Turning Data<br>Into <em>Decisions.</em>
+            </h1>
+            <p class="hero__motto">Finance. Analytics. Strategic Thinking.</p>
+            <p class="hero__statement">
+              B.Com (Honors) graduate with a foundation in financial accounting, taxation,
+              and analytical problem-solving—focused on applying quantitative rigor and structured
+              reporting to support sound financial and business decisions.
+            </p>
+            <div class="hero__actions">
+              <a href="projects.html" class="btn btn--primary">Explore Projects</a>
+              <a href="contact.html" class="btn btn--secondary">Contact Me</a>
+              <button type="button" class="link-editorial" data-open-cv>View CV Summary</button>
+            </div>
+          </div>
+
+          <figure class="hero__visual">
+            <div class="hero__portrait-frame">
+              <img
+                src="assets/images/amar-portrait.jpg"
+                alt="Professional portrait of Gummadavelly Amar Shanmukh"
+                class="hero__portrait"
+                width="800"
+                height="1000">
+            </div>
+            <figcaption class="hero__visual-caption">
+              <span class="hero__visual-index">01 / Profile</span>
+              <span>B.Com (Honors) &middot; OU</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EDITORIAL STATEMENT & PROOF BAND (Inspired by Reference 2) -->
+    <section class="editorial-banner" aria-labelledby="editorial-statement-heading">
+      <div class="container">
+        <div class="editorial-banner__meta">
+          <span>Avinash College of Commerce (OU) &middot; 2023&ndash;2026</span>
+          <span>Analytical Practice</span>
+        </div>
+        <h2 id="editorial-statement-heading" class="editorial-banner__headline">
+          Finance <span class="editorial-banner__amp">&amp;</span> Strategy
+        </h2>
+      </div>
+    </section>
+
+    <section class="proof-band" aria-label="Verified Academic and Professional Highlights">
+      <div class="container">
+        <div class="proof-band__metrics">
+          <div class="reveal">
+            <p class="metric-item__value tabular-nums">8.26<span class="metric-item__value--accent"> / 10</span></p>
+            <p class="metric-item__label">Bachelor of Commerce (Honors) CGPA, Avinash College of Commerce (Osmania University)</p>
+          </div>
+          <div class="reveal reveal--delay-1">
+            <p class="metric-item__value tabular-nums">07</p>
+            <p class="metric-item__label">Verified certifications across Excel, Financial Modelling, Data Analytics, Risk &amp; AI</p>
+          </div>
+          <div class="reveal reveal--delay-2">
+            <p class="metric-item__value">Jul 2025<span class="metric-item__value--accent"> &ndash; Present</span></p>
+            <p class="metric-item__label">Branding and Marketing Intern at Valtriq, executing data-driven campaign strategies</p>
+          </div>
+        </div>
+
+        <div class="proof-band__summary">
+          <div class="reveal">
+            <p class="proof-band__copy">
+              Combining commercial accounting fundamentals with structured spreadsheet modelling and
+              business analytics to translate raw figures into clear operational insight.
+            </p>
+            <div class="proof-band__cta-row">
+              <a href="services.html" class="btn btn--primary">Explore Services</a>
+              <a href="experience.html" class="btn btn--secondary">View Experience</a>
+            </div>
+          </div>
+
+          <ul class="domain-tags reveal reveal--delay-1" aria-label="Core Focus Areas">
+            <li class="domain-tag">Financial Analysis</li>
+            <li class="domain-tag">Business Analytics</li>
+            <li class="domain-tag">Business Intelligence</li>
+            <li class="domain-tag">Excel Solutions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SELECTED EXPERTISE / SERVICES -->
+    <section class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">02 / Capabilities</p>
+            <h2 id="services-heading" class="section-heading">
+              Structured <em>Analytical</em> Services
+            </h2>
+          </div>
+          <p class="section-header__intro">
+            Disciplined financial and analytical support built around accuracy, clarity,
+            and practical business relevance.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-cell reveal">
+            <p class="service-cell__index">01</p>
+            <h3 class="service-cell__title">Financial Analysis</h3>
+            <p class="service-cell__desc">
+              Evaluation of financial statements, accounting ratios, taxation considerations,
+              and foundational financial models to assess performance and support planning.
+            </p>
+            <p class="service-cell__focus">Financial Modelling &middot; Accounting &middot; Risk Theory</p>
+          </article>
+
+          <article class="service-cell reveal reveal--delay-1">
+            <p class="service-cell__index">02</p>
+            <h3 class="service-cell__title">Business Analytics</h3>
+            <p class="service-cell__desc">
+              Quantitative analysis of operational and marketing performance metrics to identify
+              patterns, measure campaign impact, and inform strategic decisions.
+            </p>
+            <p class="service-cell__focus">KPI Framing &middot; Campaign Insights &middot; Research</p>
+          </article>
+
+          <article class="service-cell reveal">
+            <p class="service-cell__index">03</p>
+            <h3 class="service-cell__title">Business Intelligence</h3>
+            <p class="service-cell__desc">
+              Clean, readable reporting structures and visual summaries that bring recurring
+              metrics into a single decision-ready view for stakeholders.
+            </p>
+            <p class="service-cell__focus">Data Visualisation &middot; Reporting Systems</p>
+          </article>
+
+          <article class="service-cell reveal reveal--delay-1">
+            <p class="service-cell__index">04</p>
+            <h3 class="service-cell__title">Excel Solutions</h3>
+            <p class="service-cell__desc">
+              Well-organised workbooks, dynamic financial templates, and structured reporting
+              schedules designed for clarity, auditability, and ease of use.
+            </p>
+            <p class="service-cell__focus">Spreadsheet Architecture &middot; Financial Templates</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION (Respecting "Skip Projects for now") -->
+    <section class="section section--bordered-top" aria-labelledby="projects-status-heading">
+      <div class="container">
+        <div class="projects-status reveal">
+          <div>
+            <span class="projects-status__badge">03 / Projects &mdash; Curating</span>
+            <h2 id="projects-status-heading" class="section-heading">
+              Analytical Case Studies<br><em>In Preparation</em>
+            </h2>
+          </div>
+          <div>
+            <p class="projects-status__desc">
+              Verified dashboards, financial models, and analytical workbooks are currently
+              being documented and prepared for public review. Rather than displaying placeholder
+              datasets, each case study will be published with original screenshots, methodology,
+              and verified calculations.
+            </p>
+            <div class="projects-status__study">
+              <span>Documented Academic Study (CV)</span>
+              Impact of Branding on Consumer Behaviour
+            </div>
+            <div style="margin-top: 1.5rem;">
+              <a href="projects.html" class="link-editorial">Visit Projects Archive</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CREDENTIALS & EXPERIENCE SNAPSHOT -->
+    <section class="section section--bordered-top" aria-labelledby="credentials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">04 / Background</p>
+            <h2 id="credentials-heading" class="section-heading">
+              Experience &amp; <em>Credentials</em>
+            </h2>
+          </div>
+          <a href="experience.html" class="link-editorial">Full Experience &amp; Education</a>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="reveal">
+            <h3 class="credential-column__title">Experience &amp; Education</h3>
+
+            <article class="timeline-item">
+              <p class="timeline-item__period">July 2025 &ndash; Present</p>
+              <h4 class="timeline-item__role">Branding and Marketing Intern</h4>
+              <p class="timeline-item__org">Valtriq</p>
+              <p class="timeline-item__detail">
+                Designing and executing digital marketing campaigns, strengthening brand visibility,
+                and developing data-driven social media strategies for a growing startup.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <p class="timeline-item__period">2023 &ndash; 2026 &middot; 8.26 / 10 CGPA</p>
+              <h4 class="timeline-item__role">Bachelor of Commerce (Honors)</h4>
+              <p class="timeline-item__org">Avinash College of Commerce (Osmania University)</p>
+              <p class="timeline-item__detail">
+                Core grounding in financial accounting, taxation, and quantitative commercial analysis.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <p class="timeline-item__period">2021 &ndash; 2023 &middot; 79.2%</p>
+              <h4 class="timeline-item__role">Intermediate / Senior Secondary</h4>
+              <p class="timeline-item__org">Avinash College of Commerce</p>
+            </article>
+          </div>
+
+          <div class="reveal reveal--delay-1">
+            <h3 class="credential-column__title">Verified Certifications</h3>
+            <ul class="cert-list">
+              <li class="cert-list__item">
+                <span class="cert-list__name">SEBI Investors Awareness</span>
+                <span class="cert-list__year tabular-nums">2026</span>
+              </li>
+              <li class="cert-list__item">
+                <span class="cert-list__name">Risk Management and Financial Theory</span>
+                <span class="cert-list__year tabular-nums">2026</span>
+              </li>
+              <li class="cert-list__item">
+                <span class="cert-list__name">Product Ideation, Design, Management</span>
+                <span class="cert-list__year tabular-nums">2026</span>
+              </li>
+              <li class="cert-list__item">
+                <span class="cert-list__name">Financial Modelling</span>
+                <span class="cert-list__year tabular-nums">2025</span>
+              </li>
+              <li class="cert-list__item">
+                <span class="cert-list__name">Data Analytics Job Simulation</span>
+                <span class="cert-list__year tabular-nums">2025</span>
+              </li>
+              <li class="cert-list__item">
+                <span class="cert-list__name">Introduction to Gen AI</span>
+                <span class="cert-list__year tabular-nums">2025</span>
+              </li>
+              <li class="cert-list__item">
+                <span class="cert-list__name">Excel Pro</span>
+                <span class="cert-list__year tabular-nums">2024</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CLOSING CONTACT BAND -->
+    <section class="closing-cta" aria-labelledby="closing-cta-heading">
+      <div class="container closing-cta__inner">
+        <div class="reveal">
+          <p class="eyebrow">05 / Connect</p>
+          <h2 id="closing-cta-heading" class="closing-cta__headline">
+            Open to finance roles,<br>analytics work &amp; <em>enquiries.</em>
+          </h2>
+          <div class="proof-band__cta-row">
+            <a href="contact.html" class="btn btn--primary">Send an Enquiry</a>
+            <button type="button" class="btn btn--secondary" data-open-cv>View CV Summary</button>
+          </div>
+        </div>
+
+        <div class="closing-cta__panel reveal reveal--delay-1">
+          <div class="contact-row">
+            <div>
+              <p class="contact-row__label">Email</p>
+              <a href="mailto:amarshanmukh@gmail.com" class="contact-row__value">amarshanmukh@gmail.com</a>
+            </div>
+            <button
+              type="button"
+              class="btn btn--secondary btn--sm"
+              data-copy-text="amarshanmukh@gmail.com"
+              data-feedback-target="home-copy-feedback">
+              Copy
+            </button>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <p class="contact-row__label">Phone</p>
+              <a href="tel:+919951856176" class="contact-row__value tabular-nums">+91 99518 56176</a>
+            </div>
+          </div>
+
+          <div class="contact-row" style="border-bottom: none; padding-bottom: 0;">
+            <div>
+              <p class="contact-row__label">LinkedIn</p>
+              <a
+                href="https://www.linkedin.com/in/amar-shanmukh-g-5522a0281"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row__value">
+                linkedin.com/in/amar-shanmukh-g-5522a0281
+              </a>
+            </div>
+          </div>
+
+          <p id="home-copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="brand-mark">
+            <span>Gummadavelly Amar Shanmukh</span><span class="brand-mark__dot" aria-hidden="true"></span>
+          </a>
+          <p class="site-footer__brand-desc">
+            Finance, Business Analytics, Business Intelligence &amp; Excel Solutions.
+            Based in Hyderabad, Telangana, India.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navigation</h2>
+          <ul class="site-footer__list">
+            <li><a href="index.html" class="site-footer__link">Home</a></li>
+            <li><a href="about.html" class="site-footer__link">About</a></li>
+            <li><a href="services.html" class="site-footer__link">Services</a></li>
+            <li><a href="projects.html" class="site-footer__link">Projects</a></li>
+            <li><a href="experience.html" class="site-footer__link">Experience</a></li>
+            <li><a href="contact.html" class="site-footer__link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Direct Contact</h2>
+          <ul class="site-footer__list">
+            <li><a href="mailto:amarshanmukh@gmail.com" class="site-footer__link">amarshanmukh@gmail.com</a></li>
+            <li><a href="tel:+919951856176" class="site-footer__link tabular-nums">+91 99518 56176</a></li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/amar-shanmukh-g-5522a0281"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="site-footer__link">
+                LinkedIn Profile
+              </a>
+            </li>
+            <li><span class="site-footer__link" style="color: var(--color-silver-blue);">Hyderabad, Telangana, India</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span id="current-year">2026</span> Gummadavelly Amar Shanmukh. All rights reserved.</p>
+        <p>Turning Data Into Decisions.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Privacy-Safe CV Summary Modal -->
+  <div
+    id="cv-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cv-modal-title"
+    aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-dialog__header">
+        <div>
+          <p class="eyebrow">Curriculum Vitae Summary</p>
+          <h2 id="cv-modal-title" class="section-heading" style="margin-top: 0.5rem;">
+            Gummadavelly Amar Shanmukh
+          </h2>
+          <p style="margin-top: 0.35rem; font-size: var(--text-sm); color: var(--color-silver-blue);">
+            Hyderabad, Telangana, India &middot; amarshanmukh@gmail.com &middot; +91 99518 56176
+          </p>
+        </div>
+        <button id="cv-modal-close" class="modal-close" type="button">Close</button>
+      </div>
+
+      <div class="cv-section">
+        <h3 class="cv-section__title">Career Objective</h3>
+        <p class="cv-section__text">
+          Dynamic B.Com (Honors) graduate with a strong foundation in financial accounting,
+          taxation, and analytical skills, seeking an entry-level finance role to apply quantitative
+          expertise and contribute to organizational financial strategies.
+        </p>
+      </div>
+
+      <div class="cv-section">
+        <h3 class="cv-section__title">Work Experience</h3>
+        <p style="font-weight: 500; color: var(--color-white);">
+          Branding and Marketing Intern &mdash; Valtriq (July 2025 &ndash; Present)
+        </p>
+        <p class="cv-section__text" style="margin-top: 0.35rem;">
+          Designing and executing digital marketing campaigns, enhancing brand visibility, and
+          developing data-driven social media strategies to strengthen overall brand presence.
+        </p>
+      </div>
+
+      <div class="cv-section cv-grid">
+        <div>
+          <h3 class="cv-section__title">Education</h3>
+          <ul class="cv-section__text" style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <li><strong>B.Com (Honors)</strong> &mdash; Avinash College of Commerce (OU) &middot; 8.26/10 CGPA (2023&ndash;2026)</li>
+            <li><strong>Intermediate</strong> &mdash; Avinash College of Commerce &middot; 79.2% (2021&ndash;2023)</li>
+            <li><strong>Secondary School</strong> &mdash; Deccan International School &middot; 83% (2011&ndash;2021)</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="cv-section__title">Additional Skills</h3>
+          <p class="cv-section__text">
+            Project Management Skills, Digital Marketing, Negotiation, Critical Thinking,
+            Communication Skills, Teamwork, Time Management.
+          </p>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <h3 class="cv-section__title">Certifications</h3>
+        <p class="cv-section__text">
+          Excel Pro (2024) &middot; Data Analytics Job Simulation (2025) &middot; Introduction to Gen AI (2025) &middot;
+          Financial Modelling (2025) &middot; Risk Management and Financial Theory (2026) &middot;
+          Product Ideation, Design, Management (2026) &middot; SEBI Investors Awareness (2026)
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/intro.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* ==========================================================================
+   DESIGN SYSTEM TOKENS
+   Brand Identity: Gummadavelly Amar Shanmukh
+   Palette: Reference 1 (Navy #0A0F1E, Silver Blue #8FA3C7, Copper #E8743B)
+   ========================================================================== */
+
+:root {
+  /* Core Approved Brand Colours */
+  --color-navy: #0A0F1E;
+  --color-silver-blue: #8FA3C7;
+  --color-copper: #E8743B;
+
+  /* Neutral Contrast Surfaces (Strictly for editorial readability) */
+  --color-white: #FFFFFF;
+  --color-off-white: #F4F6F9;
+  --color-ink-dark: #0A0F1E;
+  --color-ink-muted-dark: #42506B;
+
+  /* Structural Alpha Tokens (Derived strictly from approved palette) */
+  --border-silver-subtle: rgba(143, 163, 199, 0.22);
+  --border-silver-medium: rgba(143, 163, 199, 0.45);
+  --border-navy-subtle: rgba(10, 15, 30, 0.14);
+  --surface-navy-tint: rgba(143, 163, 199, 0.05);
+  --surface-navy-tint-hover: rgba(143, 163, 199, 0.1);
+  --surface-copper-tint: rgba(232, 116, 59, 0.12);
+
+  /* Typography — Max 2 Families */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Responsive Editorial Type Scale */
+  --text-mega: clamp(3rem, 9vw, 8.25rem);
+  --text-hero: clamp(2.75rem, 6vw, 5.5rem);
+  --text-h2: clamp(2rem, 3.8vw, 3.25rem);
+  --text-h3: clamp(1.35rem, 2vw, 1.75rem);
+  --text-lead: clamp(1.0625rem, 1.4vw, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --container-gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4.5rem, 9vw, 8.5rem);
+  --header-height: 76px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 420ms;
+  --duration-slow: 700ms;
+
+  /* Radii (Editorial crispness + pill CTAs inspired by Reference 2) */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-pill: 9999px;
+}
